@@ -12,18 +12,29 @@ A sample barcoded FCS file whose barcode scheme corresponds to the sample key is
 ==Opening the SCD and loading data==
 Upon opening the debarcoder, you will be prompted to select a barcode key. Once the main application window has opened, click on the 'Select FCS File' button to load your data. If at any point you edit your barcode key, you will need to re-load it into the debarcoder with the 'Change Key' button in order for that edit to take effect.
 
+==Parameter Definitions==
+
+There are three parameters that contribute to the barcode deconvolution.
+===Minimum Separation Cutoff===
+This number defines the minimum distance required between the "positive" and "negative" barcode channels on an individual cell in order for that cell to be assigned to a barcode, rather than discarded. The barcode intensities are rescaled such that the separations fall between 0 and 1. Below, the barcode intensities and separations are plotted for six cells. Note that cell 2 is likely debris, and cell 6 is likely a doublet; this is reflected in their low separation values. A separation cutoff of 0.3, for example, would keep cells 1,3,4, and 5 but discard cells 2 and 6.
+[[https://github.com/nolanlab/single-cell-debarcoder/raw/master/plots/sep_defn.png]]
+===Maximum Mahalanobis Distance===
+After cells are assigned barcodes, the populations can be trimmed based on Mahalanobis distance to exclude the outliers in each population. Below several biaxial plots of barcode 111000 are shown, and the cells are colored by Mahalanobis distance. To exclude the red and orange cells, one would set the Mahalanobis threshold to 40.
+[[https://github.com/nolanlab/single-cell-debarcoder/raw/master/plots/biax_labeled.png]]
+===Arcsinh Cofactor===
+The data transformed using ''arcsinh(x/cofactor)''. The default cofactor is 5.
+
 ==Debarcoding==
+
 ===Preliminary debarcoding===
 Click on the 'Debarcode' button to perform a preliminary debarcoding over a range of separation parameters. This may take a few moments. When it is finished, the panel on the right will display a plot of the yield for each barcode population as a function of separation cutoff. Clicking on any line in the plot will cause the label from the barcode key corresponding to that population to be displayed. 
 
-[[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/yields.tiff]]
+[[https://github.com/nolanlab/single-cell-debarcoder/raw/master/plots/yields.png]]
 
-Below this plot of the individual barcode populations is a histogram of total event counts binned by barcode separation.
-===Parameter definitions===
-There are three parameters that contribute to the barcode deconvolution.
-* ''Minimum Separation Cutoff'': This is a number between 0 and 1 that defines the minimum distance required between the "positive" and "negative" barcode channels in order for a cell to be assigned to a barcode, rather than discarded. For a visual explanation, see the discussion of the color plots.
-* ''Maximum Mahalanobis Distance'': After cells are assigned barcodes, the populations can be trimmed based on Mahalanobis distance to exclude the outliers in each population. See that biaxial plots for a visual.
-* ''Arcsinh Cofactor'': The data transformed using ''arcsinh(x/cofactor)''. The default cofactor is 5.
+Below this will be a histogram of total event counts binned by barcode separation.
+
+[[https://github.com/nolanlab/single-cell-debarcoder/raw/master/plots/hist.png]]
+
 ===Parameter selection===
 Use the yield profile from the preliminary debarcoding to enter an initial minimum separation.
 
