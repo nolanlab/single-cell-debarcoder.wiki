@@ -40,7 +40,15 @@ Evaluate the minimum separation cutoff by browsing through the ''Color'' plots o
 
 [[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/zoom_in.png]] 
 
-Adjust the cutoff if necessary, settling on the smallest value for which all populations consist of cells in which positive and negative barcodes are well-separated.
+After zooming, you can scroll through the events by dragging with the pan tool. 
 
+[[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/pan.png]] 
+
+
+Adjust the cutoff if necessary, settling on the smallest value for which all populations consist of cells in which positive and negative barcodes are well-separated. Below is what the ''Color'' plot may look like if a too-lenient separation cutoff is chosen. By zooming in one can see there are numerous suspected doublets.
+
+[[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/too_low.png]]
+
+[[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/too_low_closeup.png]]
 ===Saving debarcoded FCS files===
 Create a separate FCS file for each barcode population by pressing the ''Save Debarcoded Files'' button, which will give a prompt to select the folder in which to save the files. The files will be named by appending the entries in the barcode key to the base file name written next to the ‘Save Debarcoded Files’ button.
