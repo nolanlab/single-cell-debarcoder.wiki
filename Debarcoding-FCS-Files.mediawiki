@@ -3,7 +3,7 @@
 Prepare your barcode key before opening the Debarcoder. The barcode key is a spreadsheet that lists the masses of the barcode metals, the names of the barcode populations, and a binary key that lists the barcode for each population. A sample that demonstrates the format is the file ''sample_barcode_key.csv'' that was included in the SCD download.
 
 Important notes on the formatting of the barcode key:
-* The barcode key must be saved as csv. You can do this in Excel by making a spreadsheet and then choosing "Save As ..." and then selecting ''.csv'' in the ''Format'' menu.
+* The barcode key must be saved as ''.csv.'' You can do this in Excel by making a spreadsheet and then choosing "Save As ..." and then selecting ''.csv'' in the "Format" menu.
 * Certain types of Excel formatting will cause problems even after being saved as csv. To avoid this, if you're copying and pasting from an existing spreadsheet, use "pastespecial > values."
 * You can have any string in the top left cell of the spreadsheet, just do not leave it empty.
 ===FCS file===
