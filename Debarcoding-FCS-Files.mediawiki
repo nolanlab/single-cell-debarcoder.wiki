@@ -22,7 +22,7 @@ After initial barcode assignment, the barcode populations can be trimmed based o
 ===Arcsinh Cofactor===
 The data are transformed using ''x -> arcsinh(x/cofactor)''. The default cofactor is 5. Since this cofactor affects where the transformation switches from a linear to a logarhythmic regime, you may want to adjust it depending on level of background.
 
-==Debarcoding workflow==
+==Using the plots to select the parameters==
 
 ===Preliminary debarcoding===
 Click on the 'Debarcode' button to perform a preliminary debarcoding over a range of separation parameters. This may take a few moments. When it is finished, the panel on the right will display a plot of the yield for each barcode population as a function of separation cutoff. Clicking on any line in the plot will cause the label from the barcode key corresponding to that population to be displayed. 
@@ -33,8 +33,7 @@ Below this will be a histogram of total event counts binned by barcode separatio
 
 [[https://github.com/nolanlab/single-cell-debarcoder/raw/master/plots/hist.png]]
 
-===Parameter selection===
-====Separation Cutoff====
+===Color plots===
 Use the yield profile from the preliminary debarcoding to enter an initial minimum separation. The goal is to filter out uncertain barcode assignments but still retain sufficiently large barcode populations; a suggested starting point is a value just below which the cell count of the barcode populations dramatically decreases. In the example shown here that would be a separation cutoff of 0.4. 
 
 Evaluate the minimum separation cutoff by browsing through the ''Color'' plots of different barcode populations. Both the raw intensities on an arcsinh scale and their re-scaled values are shown, and should look very similar.  '''Only events whose separations are greater than the cutoff will be shown.''' It may be useful to use the ''zoom'' and ''pan'' tools to get a closer look. You can zoom in to a particular area by dragging a box around it.
@@ -51,7 +50,7 @@ Adjust the cutoff if necessary, settling on the smallest value for which all pop
 
 [[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/too_low_closeup.png]]
 
-====Mahalanobis Threshold====
+===Biaxial Plots===
 
 The ''Single Biaxial'' option plots two barcode parameters of a single barcode population colored by either Mahalanobis distance or separation cutoff.
 
