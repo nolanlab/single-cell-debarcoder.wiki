@@ -62,5 +62,7 @@ Reducing the Mahalanobis threshold to 18 removes the dark blue through purple ev
 
 [[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/minsep03_mahal18.png]]
 
+The process of adjustment the separation cutoff and Mahalanobis threshold may be iterative. A snapshot of all biaxial plots is also available via the 'All BC Biaxials' button.
+
 ==Saving debarcoded FCS files==
 Create a separate FCS file for each barcode population by pressing the ''Save Debarcoded Files'' button, which will give a prompt to select the folder in which to save the files. The files will be named by appending the entries in the barcode key to the base file name written next to the ‘Save Debarcoded Files’ button. There will also be an FCS file created of the events that are left unassigned to any barcode population.
