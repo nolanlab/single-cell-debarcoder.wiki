@@ -10,4 +10,4 @@ The Single Cell Debarcoder (SCD) for mass cytometry data is distributed as a sta
 
 The SCD is available  [https://github.com/nolanlab/single-cell-debarcoder/releases/latest here.]
 
-Simply download and unzip the version corresponding to your operating system. 
+Simply download and unzip the version corresponding to your operating system. You are now ready to [[Debarcoding FCS Files | debarcode FCS files.]]
