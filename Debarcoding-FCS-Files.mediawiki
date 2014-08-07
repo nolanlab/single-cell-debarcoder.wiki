@@ -14,7 +14,7 @@ Upon opening the debarcoder, you will be prompted to select a barcode key. Once 
 ==Parameter definitions==
 There are three parameters that contribute to the barcode deconvolution.
 ===Minimum Separation Cutoff===
-This number defines the minimum distance required between the "positive" and "negative" barcode channels on an individual cell in order for that cell to be assigned to a barcode, rather than discarded. The barcode intensities are rescaled such that the separations fall between 0 and 1. Below, the barcode intensities and separations are plotted for six cells. Note that Cell 2 is likely debris since all barcode channels are low, and Cell 6 is likely a doublet since more than 3 barcode channels are high; this is reflected in their low separation values. A separation cutoff of 0.3, for example, would keep cells 1,3,4, and 5 but discard cells 2 and 6.
+This number defines the minimum distance required between the "positive" and "negative" barcode channels on an individual cell in order for that cell to be assigned to a barcode, rather than discarded. The barcode intensities are rescaled such that the separations fall between 0 and 1. Below, the barcode intensities and separations are plotted for six rows of an FCS file. Note that Event 2 is likely debris since all barcode channels are low, and Event 6 is likely a doublet since more than 3 barcode channels are high; this is reflected in their low separation values. A separation cutoff of 0.3, for example, would keep cells 1, 3, 4, & 5 but discard events 2 & 6.
 [[https://github.com/nolanlab/single-cell-debarcoder/raw/master/plots/sep_defn.png]]
 ===Maximum Mahalanobis Distance===
 After initial barcode assignment, the barcode populations can be trimmed based on Mahalanobis distance to exclude the outliers in each population. Below four biaxial plots of barcode 111000 are shown, and the cells are colored by Mahalanobis distance. For example, to exclude the red and orange cells, one would set the Mahalanobis threshold to 40.
@@ -54,5 +54,5 @@ Adjust the cutoff if necessary, settling on the smallest value for which all pop
 
 The ''Single Biaxial'' option plots two barcode parameters of a single barcode population colored by either Mahalanobis distance or separation cutoff.
 
-===Saving debarcoded FCS files===
+==Saving debarcoded FCS files==
 Create a separate FCS file for each barcode population by pressing the ''Save Debarcoded Files'' button, which will give a prompt to select the folder in which to save the files. The files will be named by appending the entries in the barcode key to the base file name written next to the ‘Save Debarcoded Files’ button.
