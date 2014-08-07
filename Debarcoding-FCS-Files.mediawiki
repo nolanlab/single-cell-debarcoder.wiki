@@ -54,7 +54,13 @@ Adjust the cutoff if necessary, settling on the smallest value for which all pop
 
 ===Biaxial Plots===
 
-The 'Single Biaxial' option plots two barcode parameters of a single barcode population colored by either Mahalanobis distance or separation cutoff. 
+The 'Single Biaxial' option creates a scatter plot of two barcode parameters of a single barcode population colored by either Mahalanobis distance or separation cutoff. The example below shows a plot of BC3 x BC4, which in population 110010 should both be negative. The separation cutoff is set at 0.3 and the Mahalanobis threshold is 30.
+
+[[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/minsep03_mahal30.png]]
+
+Reducing the Mahalanobis threshold to 18 removes the dark blue through purple events, and then adjusts the color scale to the new range. 
+
+[[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/minsep03_mahal18.png]]
 
 ==Saving debarcoded FCS files==
 Create a separate FCS file for each barcode population by pressing the ''Save Debarcoded Files'' button, which will give a prompt to select the folder in which to save the files. The files will be named by appending the entries in the barcode key to the base file name written next to the ‘Save Debarcoded Files’ button. There will also be an FCS file created of the events that are left unassigned to any barcode population.
