@@ -54,7 +54,7 @@ Adjust the cutoff if necessary, settling on the smallest value for which all pop
 
 ===Biaxial Plots===
 
-The ''Single Biaxial'' option plots two barcode parameters of a single barcode population colored by either Mahalanobis distance or separation cutoff.
+The 'Single Biaxial' option plots two barcode parameters of a single barcode population colored by either Mahalanobis distance or separation cutoff. 
 
 ==Saving debarcoded FCS files==
 Create a separate FCS file for each barcode population by pressing the ''Save Debarcoded Files'' button, which will give a prompt to select the folder in which to save the files. The files will be named by appending the entries in the barcode key to the base file name written next to the ‘Save Debarcoded Files’ button. There will also be an FCS file created of the events that are left unassigned to any barcode population.
