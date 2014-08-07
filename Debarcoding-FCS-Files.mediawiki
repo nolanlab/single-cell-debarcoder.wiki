@@ -5,7 +5,8 @@ Prepare your barcode key before opening the Debarcoder. The barcode key is a spr
 Important notes on the formatting of the barcode key:
 * The barcode key must be saved as ''.csv.'' You can do this in Excel by making a spreadsheet and then choosing "Save As ..." and then selecting ''.csv'' in the "Format" menu.
 * Certain types of Excel formatting will cause problems even after being saved as csv. To avoid this, if you're copying and pasting from an existing spreadsheet, use "pastespecial > values."
-* You can have any string in the top left cell of the spreadsheet, just do not leave it empty.
+* Do not leave the top left cell of the key empty.
+
 ===FCS file===
 A sample barcoded FCS file whose barcode scheme corresponds to the sample key is available for download [https://github.com/nolanlab/single-cell-debarcoder/raw/master/sample_files/sample_barcoded_file.fcs here.]
 ==Opening the SCD and loading data==
@@ -33,12 +34,13 @@ Below this will be a histogram of total event counts binned by barcode separatio
 
 [[https://github.com/nolanlab/single-cell-debarcoder/raw/master/plots/hist.png]]
 
+Use the yield profile from the preliminary debarcoding to enter an initial minimum separation. The goal is to filter out uncertain barcode assignments but still retain sufficiently large barcode populations; this is typically a value just below which the cell count of the barcode populations dramatically decreases. In the example shown here that would be a separation cutoff of 0.4. 
+
 ===Color plots===
-Use the yield profile from the preliminary debarcoding to enter an initial minimum separation. The goal is to filter out uncertain barcode assignments but still retain sufficiently large barcode populations; a suggested starting point is a value just below which the cell count of the barcode populations dramatically decreases. In the example shown here that would be a separation cutoff of 0.4. 
 
 Evaluate the minimum separation cutoff by browsing through the ''Color'' plots of different barcode populations. Both the raw intensities on an arcsinh scale and their re-scaled values are shown, and should look very similar.  '''Only events whose separations are greater than the cutoff will be shown.''' It may be useful to use the ''zoom'' and ''pan'' tools to get a closer look. You can zoom in to a particular area by dragging a box around it.
 
-[[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/zoom_in.png]] 
+[[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/zoom.png]] 
 
 After zooming, you can scroll through the events by dragging with the pan tool. 
 
