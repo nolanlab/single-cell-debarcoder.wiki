@@ -8,6 +8,6 @@ The Single Cell Debarcoder (SCD) for mass cytometry data is distributed as a sta
 
 ==Installing the Single Cell Debarcoder==
 
-The SCD is available here: [https://github.com/nolanlab/single-cell-debarcoding/releases]
+The SCD is available here: [https://github.com/nolanlab/single-cell-debarcoder/releases/latest]
 
 Simply download and unzip the version corresponding to your operating system. 
