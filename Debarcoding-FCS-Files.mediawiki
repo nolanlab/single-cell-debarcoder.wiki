@@ -34,7 +34,7 @@ Below this will be a plot of the yield for each barcode population as a function
 
 [[https://github.com/nolanlab/single-cell-debarcoder/raw/master/plots/separation.png]]
 
-Use the yield profile from the preliminary debarcoding to enter an initial minimum separation cutoff. The goal is to filter out uncertain barcode assignments but still retain sufficiently large barcode populations; this is typically a value just below which the cell count of the barcode populations dramatically decreases. In the example shown here that would be a separation cutoff of 0.4. You may navigate back to this summary plot at any time by selecting the 'Separation' plot type.
+Use the yield profile from the preliminary debarcoding to enter an initial minimum separation cutoff. The goal is to filter out uncertain barcode assignments but still retain sufficiently large barcode populations; this is typically a value just below which the cell count of the barcode populations dramatically decreases. In the example shown here that would be a separation cutoff of 0.4-0.5. You may navigate back to this summary plot at any time by selecting the 'Separation' plot type.
 
 ===Event plots===
 
@@ -46,7 +46,7 @@ After zooming, you can scroll through the events by dragging with the pan tool.
 
 [[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/pan.png]] 
 
-Adjust the cutoffs if necessary, settling on the values for which all populations consist of cells in which positive and negative barcodes are well-separated, but without excluding more events than necessary. In contrast to the well-separated data above, below is what the 'Color' plot may look like if a too-lenient separation cutoff is chosen. By zooming in one can see there are numerous suspected doublets.
+Adjust the cutoffs if necessary, settling on the values for which all populations consist of cells in which positive and negative barcodes are well-separated, but without excluding more events than necessary. In contrast to the well-separated data above, below is what the 'Event' plot may look like if a too-lenient separation cutoff is chosen. By zooming in one can see there are numerous suspected doublets.
 
 [[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/too_low.png]]
 
@@ -58,7 +58,7 @@ The 'Single Biaxial' option creates a scatter plot of two barcode parameters of 
 
 [[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/minsep03_mahal30.png]]
 
-Reducing the Mahalanobis threshold to 18 removes the dark blue through purple events, and then adjusts the color scale to the new range. 
+Reducing the Mahalanobis threshold to 15 removes the blue events, and then adjusts the color scale to the new range. 
 
 [[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/minsep03_mahal15.png]]
 
@@ -68,7 +68,7 @@ A snapshot of all biaxial plots is also available via the 'All BC Biaxials' butt
 
 ==Barcode yields==
 
-While browsing through the Event and Biaxial plots, there will also be a bar graph that displays the total cell yield for each barcode population with the currently selected filtering parameters. The plot will automatically update when the filtering parameters are changed.
+While browsing through the Event and Biaxial plots, at top of the figure is a bar graph that displays the total cell yield for each barcode population with the currently selected filtering parameters. The plot will automatically update when the filtering parameters are changed.
 
 [[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/yield_bar.png]]
 
