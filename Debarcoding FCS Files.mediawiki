@@ -38,7 +38,7 @@ Use the yield profile from the preliminary debarcoding to enter an initial minim
 
 ===Event plots===
 
-Evaluate the minimum separation cutoff and Mahalanobis threshold by browsing through the 'Event' plots of different barcode populations. Both the raw intensities on an arcsinh scale and their re-scaled values are shown, and should look very similar.  '''Only events whose separations are greater than the cutoff will be shown.''' It may be useful to use the ''zoom'' and ''pan'' tools to get a closer look. You can zoom in to a particular area by dragging a box around it.
+Evaluate the minimum separation cutoff and Mahalanobis threshold by browsing through the 'Event' plots of different barcode populations. Both the raw intensities on an arcsinh scale and their re-scaled values are shown, and should look very similar.  '''Only events whose separations and distances meet the filtering criteria will be shown.''' It may be useful to use the ''zoom'' and ''pan'' tools to get a closer look. You can zoom in to a particular area by dragging a box around it.
 
 [[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/zoom.png]] 
 
@@ -46,7 +46,7 @@ After zooming, you can scroll through the events by dragging with the pan tool.
 
 [[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/pan.png]] 
 
-Adjust the cutoffs if necessary, settling on the smallest value for which all populations consist of cells in which positive and negative barcodes are well-separated. In contrast to the well-separated data above, below is what the 'Color' plot may look like if a too-lenient separation cutoff is chosen. By zooming in one can see there are numerous suspected doublets.
+Adjust the cutoffs if necessary, settling on the values for which all populations consist of cells in which positive and negative barcodes are well-separated, but without excluding more events than necessary. In contrast to the well-separated data above, below is what the 'Color' plot may look like if a too-lenient separation cutoff is chosen. By zooming in one can see there are numerous suspected doublets.
 
 [[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/too_low.png]]
 
@@ -66,7 +66,7 @@ The process of adjusting the separation cutoff and Mahalanobis threshold may be 
 
 A snapshot of all biaxial plots is also available via the 'All BC Biaxials' button.
 
-==Barcode yields
+==Barcode yields==
 
 While browsing through the Event and Biaxial plots, there will also be a bar graph that displays the total cell yield for each barcode population with the currently selected filtering parameters. 
 
