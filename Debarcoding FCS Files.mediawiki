@@ -32,7 +32,7 @@ When you select an FCS file, a preliminary debarcoding is performed over a range
 
 Below this will be a plot of the yield for each barcode population as a function of separation cutoff. Clicking on any line in the plot will cause the label from the barcode key corresponding to that population to be displayed. 
 
-[[https://github.com/nolanlab/single-cell-debarcoder/raw/master/plots/yields.png]]
+[[https://github.com/nolanlab/single-cell-debarcoder/raw/master/plots/separation.png]]
 
 Use the yield profile from the preliminary debarcoding to enter an initial minimum separation cutoff. The goal is to filter out uncertain barcode assignments but still retain sufficiently large barcode populations; this is typically a value just below which the cell count of the barcode populations dramatically decreases. In the example shown here that would be a separation cutoff of 0.4. You may navigate back to this summary plot at any time by selecting the 'Separation' plot type.
 
@@ -60,7 +60,7 @@ The 'Single Biaxial' option creates a scatter plot of two barcode parameters of 
 
 Reducing the Mahalanobis threshold to 18 removes the dark blue through purple events, and then adjusts the color scale to the new range. 
 
-[[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/minsep03_mahal18.png]]
+[[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/minsep03_mahal15.png]]
 
 The process of adjusting the separation cutoff and Mahalanobis threshold may be iterative.
 
