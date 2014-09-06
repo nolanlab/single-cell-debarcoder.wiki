@@ -68,7 +68,10 @@ A snapshot of all biaxial plots is also available via the 'All BC Biaxials' butt
 
 ==Barcode yields==
 
-While browsing through the Event and Biaxial plots, there will also be a bar graph that displays the total cell yield for each barcode population with the currently selected filtering parameters. 
+While browsing through the Event and Biaxial plots, there will also be a bar graph that displays the total cell yield for each barcode population with the currently selected filtering parameters. The plot will automatically update when the filtering parameters are changed.
+
+[[https://github.com/nolanlab/single-cell-debarcoder/blob/master/plots/yield_bar.png]]
+
 
 ==Saving debarcoded FCS files==
 Create a separate FCS file for each barcode population by pressing the ''Save Debarcoded Files'' button, which will give a prompt to select the folder in which to save the files. The files will be named by appending the entries in the barcode key to the base file name written next to the ‘Save Debarcoded Files’ button. There will also be an FCS file created of the events that are left unassigned to any barcode population.
