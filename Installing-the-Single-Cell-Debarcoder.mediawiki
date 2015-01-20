@@ -16,7 +16,7 @@ Simply download and unzip the version corresponding to your operating system. Yo
 
 =Running the Single Cell Debarcoder in MATLAB=
 
-Download the source code and at the prompt type 
+Download the source code, and also download the FCS reader and writer available in the [[MatlabCytofUtilities repository | https://github.com/nolanlab/MatlabCytofUtilities]]. To run the debarcoder, at the prompt type 
 
 <code> >> single_cell_debarcode_gui </code>
 
